@@ -1,0 +1,24 @@
+/* Theme: xiaohongshu-white — 小红书白底杂志风, 3:4 ratio for social media */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #fafafa;
+  --surface: #ffffff;
+  --surface-2: #f5f5f5;
+  --border: rgba(0,0,0,.04);
+  --border-strong: rgba(0,0,0,.08);
+  --text-1: #1a1a1a;
+  --text-2: #666;
+  --text-3: #999;
+  --accent: #ff2442;
+  --accent-2: #ff6b81;
+  --accent-3: #ff9f43;
+  --good: #00b894;
+  --warn: #fdcb6e;
+  --bad: #ff2442;
+  --grad: linear-gradient(135deg,#ff2442,#ff6b81 55%,#ff9f43);
+  --grad-soft: linear-gradient(135deg,#fff0f2,#fff5f6 55%,#fffaf0);
+  --shadow: 0 2px 12px rgba(255,36,66,.06);
+  --shadow-lg: 0 8px 32px rgba(255,36,66,.1);
+  --radius: 20px;
+  --radius-sm: 14px;
+}

@@ -1,0 +1,30 @@
+# GPA 4.0 Partner — 用户资料模板
+
+# 复制此文件为 profile.yml 并填写你的信息
+# cp config/profile.example.yml config/profile.yml
+
+name: ""                    # 你的姓名
+university: ""              # 学校名称
+major: ""                   # 专业方向
+grade: ""                   # 年级 (如: 大二)
+student_id: ""              # 学号 (可选，用于报告封面)
+
+language: "zh-CN"           # 输出语言: zh-CN | en
+
+preferences:
+  # 报告偏好
+  report_style: "academic"        # academic | casual | formal
+  report_format: "markdown"       # markdown | latex | docx
+
+  # PPT 偏好
+  ppt_theme: "minimal-white"      # 参考 references/ppt/themes.md 中的 36 种主题
+  ppt_animation: false            # 是否使用动画
+  ppt_presenter_notes: true       # 是否生成演讲者注释
+
+  # 复习资料偏好
+  review_detail_level: "concise"  # concise | detailed | exhaustive
+  review_include_exercises: true  # 是否包含练习题
+
+  # 备赛偏好
+  competition_level: "beginner"   # beginner | intermediate | advanced
+  competition_daily_hours: 2      # 每天可用于备赛的小时数

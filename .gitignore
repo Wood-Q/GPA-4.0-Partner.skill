@@ -1,0 +1,10 @@
+# 忽略用户资料和生成输出
+materials/
+output/
+config/profile.yml
+
+# 系统文件
+.DS_Store
+*.tmp
+*.swp
+node_modules/

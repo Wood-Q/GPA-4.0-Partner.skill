@@ -1,0 +1,23 @@
+/* Theme: academic-paper — Serif, formal, for thesis defense and academic reports */
+:root {
+  --bg: #fffffe;
+  --bg-soft: #f9f7f4;
+  --surface: #ffffff;
+  --surface-2: #f2efe9;
+  --border: rgba(0,0,0,.08);
+  --border-strong: rgba(0,0,0,.15);
+  --text-1: #2c2c2c;
+  --text-2: #5a5a5a;
+  --text-3: #999;
+  --accent: #1a3a5c;
+  --accent-2: #6b4c3b;
+  --accent-3: #8b2500;
+  --good: #2d6a4f;
+  --warn: #b07d10;
+  --bad: #a4243b;
+  --grad: linear-gradient(135deg,#1a3a5c,#6b4c3b 55%,#8b2500);
+  --grad-soft: linear-gradient(135deg,#f0f4f8,#f5f0eb 55%,#fef0ea);
+  --shadow: 0 4px 12px rgba(0,0,0,.06);
+  --shadow-lg: 0 12px 36px rgba(0,0,0,.08);
+  --font-display: var(--font-serif);
+}

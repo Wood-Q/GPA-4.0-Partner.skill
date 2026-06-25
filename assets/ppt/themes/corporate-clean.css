@@ -1,0 +1,22 @@
+/* Theme: corporate-clean — Professional, suitable for business reports and formal presentations */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f5f6f8;
+  --surface: #ffffff;
+  --surface-2: #eef0f4;
+  --border: rgba(0,0,0,.06);
+  --border-strong: rgba(0,0,0,.1);
+  --text-1: #1e293b;
+  --text-2: #475569;
+  --text-3: #94a3b8;
+  --accent: #2563eb;
+  --accent-2: #4f46e5;
+  --accent-3: #0ea5e9;
+  --good: #16a34a;
+  --warn: #d97706;
+  --bad: #dc2626;
+  --grad: linear-gradient(135deg,#2563eb,#4f46e5 55%,#0ea5e9);
+  --grad-soft: linear-gradient(135deg,#eff6ff,#eef2ff 55%,#f0f9ff);
+  --shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 12px rgba(0,0,0,.03);
+  --shadow-lg: 0 4px 12px rgba(0,0,0,.06), 0 16px 40px rgba(0,0,0,.04);
+}

@@ -1,0 +1,22 @@
+/* Theme: minimal-white — Clean, professional, academic default */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f8f9fa;
+  --surface: #ffffff;
+  --surface-2: #f1f3f5;
+  --border: rgba(0,0,0,.06);
+  --border-strong: rgba(0,0,0,.12);
+  --text-1: #1a1a2e;
+  --text-2: #4a4a6a;
+  --text-3: #8a8aa0;
+  --accent: #3b6cff;
+  --accent-2: #7a5cff;
+  --accent-3: #ff5c8a;
+  --good: #1aaf6c;
+  --warn: #f5a524;
+  --bad: #e0445a;
+  --grad: linear-gradient(135deg,#3b6cff,#7a5cff 55%,#ff5c8a);
+  --grad-soft: linear-gradient(135deg,#eef2ff,#f5ecff 55%,#ffeef5);
+  --shadow: 0 10px 30px rgba(18,24,40,.06), 0 2px 6px rgba(18,24,40,.03);
+  --shadow-lg: 0 24px 60px rgba(18,24,40,.1), 0 6px 16px rgba(18,24,40,.04);
+}

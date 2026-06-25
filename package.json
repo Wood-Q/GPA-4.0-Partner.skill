@@ -1,0 +1,23 @@
+{
+  "name": "gpa-4.0-partner",
+  "version": "1.0.0",
+  "description": "AI-powered academic companion for university students — report writing, PPT creation, exam review, and competition planning",
+  "type": "module",
+  "scripts": {
+    "init": "node scripts/init.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "new-ppt": "node scripts/new-ppt.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "skill",
+    "academic",
+    "report",
+    "ppt",
+    "exam-review",
+    "competition",
+    "university",
+    "chinese"
+  ],
+  "license": "MIT"
+}
